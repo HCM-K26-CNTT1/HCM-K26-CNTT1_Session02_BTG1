@@ -60,4 +60,7 @@ Phụ phí mưa
 - Màu chữ: #FFFFFF.
 - Màu nền: #C2410C.
 - Tỷ lệ tương phản: **6,50:1 – Đạt WCAG AA**.
-# HCM-K26-CNTT1_Session02_BTG1
+
+Mình đã áp dụng ở đâu:
+1. Mình đã áp dụng nhãn trạng thái HẾT HÀNG tại màn hình chi tiết sản phẩm ShopeeFood.
+2. Mình sử dụng chữ trắng trên nền cam đậm, đạt tỷ lệ tương phản 6,50:1.
